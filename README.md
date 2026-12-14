@@ -33,10 +33,19 @@ After cleaning, I structured the model into a clean Star Schema for fast query p
 
 ![Star Schema](Images/Starschema.png)
 
-### Data Source
+## Data Source
 The analysis is based on FinSight’s internal financial dataset (provided as a multi-sheet Excel workbook containing ~4,500 general ledger transactions and 4 lookup tables covering FY2024–FY2025).[Download Here](Documents/Finsight_Financial_Analytics.xlsx)
 
+| **Table** |	**Rows** |	**Role** |
+|---|---| --- |
+| FactFinancialTransactions |	4,500 |	Fact table with one row per ledger posting |
+| DimAccount |	38 |	Chart of accounts and P&L layout |
+| DimDepartment |	10 |	Corporate departments |
+| DimBranch |	8	| Branch locations |
+| DimCostCentre |	12 |	Functional cost pools |
+| DimDate |	built in DAX |	Calendar table for time intelligence |
 
-
-### Key DAX Measures & Business Logic
+## Key DAX Measures & Business Logic
 I built custom DAX measures to handle financial sign logic, dynamic P&L subtotals, and time-intelligence comparisons: Revenue, cost of sales, operating expenses, total expenses, gross, operating and net profit, three margins, prior-year and YoY versions of each, and a month-on-month revenue measure. The full list with DAX is available [Here](Documents/Measures.txt)
+
+
