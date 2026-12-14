@@ -31,6 +31,7 @@ After cleaning, I structured the model into a clean Star Schema for fast query p
 
 - **Dynamic Date Table**: Generated directly inside Power BI using DAX (CALENDARAUTO / CALENDAR) to power Year-over-Year (YoY) and Month-over-Month (MoM) variance calculations.
 
-![Star Schema](Images/StarSchema.png)
+![Star Schema](Images/Starschema.png)
 
+Data Source: The analysis is based on FinSight’s internal financial dataset (provided as a multi-sheet Excel workbook containing ~4,500 general ledger transactions and 4 lookup tables covering FY2024–FY2025). cli
 
