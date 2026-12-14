@@ -11,10 +11,16 @@ The report gives leadership a single source of truth which conatains an Executiv
 Before building any visuals, I audited and transformed the raw financial records (~4,500 rows) in Power Query to ensure data accuracy and prevent broken relationships:
 ### Data Preparation & Quality Checks (Power Query)
 - **Header & Text Standardization:** Promoted the first rows to headers in DimDepartment and DimCostCentre, and applied Trim and Clean transformations across text columns to remove trailing spaces and hidden characters.
+
 - **Data Type Formatting: Converted** TransactionDate from text to a proper Date format to support time-intelligence calculations.
+
 - **Referential Integrity Handling:** Replaced 96 blank DepartmentID and 58 blank CostCentreID records with "Unassigned", adding matching "Unassigned" rows to their respective dimension tables so no financial totals were dropped during filtering.
+
 - **Duplicate & Audit Verification:** Investigated eight repeated transaction references; confirmed each entry had a distinct date and amount, so all legitimate records were retained.
+  
 - **Schema Optimization:** Removed a redundant Chart of Accounts table and narrowed DimAccount down to the specific fields required for Profit & Loss reporting.Accounting.
+  
+- **Sign Logic:** Verified that every debit and credit flag aligned with its account's normal balance. Because raw amounts were stored as positive values, I handled all positive/negative sign logic dynamically inside DAX measures.
 
 ### Star Schema Architecture
 After cleaning, I structured the model into a clean Star Schema for fast query performance:
@@ -23,5 +29,5 @@ After cleaning, I structured the model into a clean Star Schema for fast query p
 
 - **Dimension Tables**: Connected via single-direction, one-to-many (1:*) relationships to slice data across Accounts (DimAccount), Departments (DimDepartment), Branches (DimBranch), and Cost Centres (DimCostCentre).
 
--** Dynamic Date Table**: Generated directly inside Power BI using DAX (CALENDARAUTO / CALENDAR) to power Year-over-Year (YoY) and Month-over-Month (MoM) variance calculations.
-- **Sign Logic:** Verified that every debit and credit flag aligned with its account's normal balance. Because raw amounts were stored as positive values, I handled all positive/negative sign logic dynamically inside DAX measures.
+- **Dynamic Date Table**: Generated directly inside Power BI using DAX (CALENDARAUTO / CALENDAR) to power Year-over-Year (YoY) and Month-over-Month (MoM) variance calculations.
+
