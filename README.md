@@ -33,5 +33,6 @@ After cleaning, I structured the model into a clean Star Schema for fast query p
 
 ![Star Schema](Images/Starschema.png)
 
-Data Source: The analysis is based on FinSight’s internal financial dataset (provided as a multi-sheet Excel workbook containing ~4,500 general ledger transactions and 4 lookup tables covering FY2024–FY2025). cli
+Data Source: The analysis is based on FinSight’s internal financial dataset (provided as a multi-sheet Excel workbook containing ~4,500 general ledger transactions and 4 lookup tables covering FY2024–FY2025).[Download Here](Documents/Finsight_Financial_Analytics.xlsx)
+
 
