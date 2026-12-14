@@ -93,4 +93,19 @@ Six synchronized trend charts tracking monthly performance across FY2024 and FY2
 ```
 Month-on-month revenue analysis.
 ```
+### Department and Branch Breakdown
+Operational efficiency view comparing Net Profit across all 8 regional branches, Total Expenses across 7 departments, and a detailed drill-down decomposition tree of branch-level spending
 
+![Department and Branch](Images/Department.jpeg)
+
+```
+Branch and department performance analysis.
+```
+### Management Narration
+Dedicated executive briefing tab translating the dashboard's numbers into plain-English insights and three actionable strategic recommendations for leadership.
+
+![Management Narration](Images/Narration.jpeg)
+
+```
+Narration showing problem and recommendation
+```
