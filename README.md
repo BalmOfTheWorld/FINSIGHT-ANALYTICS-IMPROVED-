@@ -60,3 +60,11 @@ I built custom DAX measures to handle financial sign logic, dynamic P&L subtotal
 - Year-End Spending Spikes: While December brought the highest monthly sales (₦0.25bn), unchecked year-end expenses hit ₦0.40bn, resulting in a single-month loss of -₦395M.
 
 ## Dashboard Visualization
+To make the financial data easy for executives and department heads to explore, I designed a six-page interactive Power BI report with a consistent left-hand navigation panel and global slicers (Branch, Department, and Region).
+1. Overview
+
+
+
+   
+```
+High-level executive summary displaying 8 KPI cards (Revenue, Gross Profit, Operating Profit, Net Profit, Costs, and Margins) with YoY comparisons, a Month-over-Month (MoM %) revenue growth line chart, and an interactive Decomposition Tree to drill down by Region, Branch, Account, and Department
