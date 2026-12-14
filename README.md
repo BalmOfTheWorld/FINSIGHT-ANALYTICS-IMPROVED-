@@ -31,3 +31,6 @@ After cleaning, I structured the model into a clean Star Schema for fast query p
 
 - **Dynamic Date Table**: Generated directly inside Power BI using DAX (CALENDARAUTO / CALENDAR) to power Year-over-Year (YoY) and Month-over-Month (MoM) variance calculations.
 
+![Star Schema](Images/StarSchema.png)
+
+
