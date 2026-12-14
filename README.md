@@ -135,4 +135,4 @@ This dashboard gives leadership the visibility they need to shift their focus fr
 
 ## Let's Connect!
 
-If you have feedback on the data model, DAX measures, or dashboard layout, feel free to reach out via [Linkedin](linkedin.com/in/adelowooluwasegundavid/) or via [mail](balmcontentverse@gmail.com) or open an issue in this repository.
+If you have feedback on the data model, DAX measures, or dashboard layout, feel free to reach out via [Linkedin](https://www.linkedin.com/in/adelowooluwasegundavid/) or via [E-mail](mailto:balmcontentverse@gmail.com) or open an issue in this repository.
