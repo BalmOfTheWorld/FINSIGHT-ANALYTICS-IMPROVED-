@@ -109,4 +109,5 @@ Dedicated executive briefing tab translating the dashboard's numbers into plain-
 ```
 Narration showing problem and recommendation
 ```
-Want to interact with the Dashboard? [click here](
+Want to interact with the Dashboard? [_click here_](Documents/Finsight.pbix)
+No Power BI application? Not to worry, [_Explore here_](Documents/Finsight.pdf)
