@@ -61,10 +61,20 @@ I built custom DAX measures to handle financial sign logic, dynamic P&L subtotal
 
 ## Dashboard Visualization
 To make the financial data easy for executives and department heads to explore, I designed a six-page interactive Power BI report with a consistent left-hand navigation panel and global slicers (Branch, Department, and Region).
-1. Overview
+### Overview
+High-level executive summary displaying 8 KPI cards (Revenue, Gross Profit, Operating Profit, Net Profit, Costs, and Margins) with YoY comparisons, a Month-over-Month (MoM %) revenue growth line chart, and an interactive Decomposition Tree to drill down by Region, Branch, Account, and Department.
 
-
-
-   
+![Overview](Images/Overview.jpeg)
+  
 ```
-High-level executive summary displaying 8 KPI cards (Revenue, Gross Profit, Operating Profit, Net Profit, Costs, and Margins) with YoY comparisons, a Month-over-Month (MoM %) revenue growth line chart, and an interactive Decomposition Tree to drill down by Region, Branch, Account, and Department
+Overview dashboard summarizing the company's financial performance.
+```
+### Profit and Loss
+Standardized financial statement matrix comparing FY2024 vs. FY2025 across Sales Revenue, Direct Costs, Operating Expenses (Administrative, Finance, Occupancy, Personnel, Selling & Distribution), and Net Profit.
+
+![ProfitandLoss](Images/ProfitandLoss.jpeg)
+
+```
+Profit and loss statement with FY2024 and FY2025 comparisons.
+```
+### Cost
