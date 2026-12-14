@@ -3,8 +3,10 @@ A Power BI financial reporting solution for a Nigerian FMCG distributor. Built a
 ## OVERVIEW
 A Nigeria medium-sized fast-moving consumer goods (FMCG) company operating in 7 major cities: Lagos, Abuja, Port Harcourt, Ibadan, Kano, benin City, and Enugu with the name-FinSight Distribution & Consumer Products Ltd. Between 2024 and 2925, the company made over **52%** in revenue but gross margin kept reducing, which also caused losses before tax to get bigger. This brought up an important business question: **Why is strong revenue growth not turning into profits?**
 
-Historically, FinSight relied on cumbersome, manual Excel workbooks prepared by branch accountants, leaving leadership without timely or granular visibility into why sales growth wasn't reaching the bottom line. Stepping into the role of a Senior Business Intelligence Analyst, I replaced their static reporting workflow with an automated, interactive Power BI Financial Reporting Solution. The report gives leadership a single source of truth which conatains an Executive Overview, a standardized Profit & Loss (P&L) Statement, Cost & Monthly Trend Breakdowns, and a Branch & Departmental Analysis—to pinpoint margin leaks and evaluate cost efficiency across the business. By combining these views, stakeholders can see how things are going from one period to the next, spot early signs of rising costs, and get specific about the tasks that are hurting the bottom line.
-````````````````````
+Historically, FinSight relied on cumbersome, manual Excel workbooks prepared by branch accountants, leaving leadership without timely or granular visibility into why sales growth wasn't reaching the bottom line. Stepping into the role of a Senior Business Intelligence Analyst, I replaced their static reporting workflow with an automated, interactive Power BI Financial Reporting Solution. 
+
+The report gives leadership a single source of truth which conatains an Executive Overview, a standardized Profit & Loss (P&L) Statement, Cost & Monthly Trend Breakdowns, and a Branch & Departmental Analysis—to pinpoint margin leaks and evaluate cost efficiency across the business. By combining these views, stakeholders can see how things are going from one period to the next, spot early signs of rising costs, and get specific about the tasks that are hurting the bottom line.
+
 ## Data Cleaning & Modeling Methodology
 Before building any visuals, I audited and transformed the raw financial records (~4,500 rows) in Power Query to ensure data accuracy and prevent broken relationships:
 ### Data Preparation & Quality Checks (Power Query)
@@ -12,5 +14,14 @@ Before building any visuals, I audited and transformed the raw financial records
 - **Data Type Formatting: Converted** TransactionDate from text to a proper Date format to support time-intelligence calculations.
 - **Referential Integrity Handling:** Replaced 96 blank DepartmentID and 58 blank CostCentreID records with "Unassigned", adding matching "Unassigned" rows to their respective dimension tables so no financial totals were dropped during filtering.
 - **Duplicate & Audit Verification:** Investigated eight repeated transaction references; confirmed each entry had a distinct date and amount, so all legitimate records were retained.
-- **Schema Optimization:** Removed a redundant Chart of Accounts table and narrowed DimAccount down to the specific fields required for Profit & Loss reporting.Accounting
+- **Schema Optimization:** Removed a redundant Chart of Accounts table and narrowed DimAccount down to the specific fields required for Profit & Loss reporting.Accounting.
+
+### Star Schema Architecture
+After cleaning, I structured the model into a clean Star Schema for fast query performance:
+
+- **Central Fact Table (FactFinancialTransactions)**: ~4,500 cleansed ledger transactions across FY2024 and FY2025.
+
+- **Dimension Tables**: Connected via single-direction, one-to-many (1:*) relationships to slice data across Accounts (DimAccount), Departments (DimDepartment), Branches (DimBranch), and Cost Centres (DimCostCentre).
+
+-** Dynamic Date Table**: Generated directly inside Power BI using DAX (CALENDARAUTO / CALENDAR) to power Year-over-Year (YoY) and Month-over-Month (MoM) variance calculations.
 - **Sign Logic:** Verified that every debit and credit flag aligned with its account's normal balance. Because raw amounts were stored as positive values, I handled all positive/negative sign logic dynamically inside DAX measures.
