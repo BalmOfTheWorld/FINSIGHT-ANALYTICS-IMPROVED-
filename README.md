@@ -109,8 +109,6 @@ Dedicated executive briefing tab translating the dashboard's numbers into plain-
 ```
 Narration showing problem and recommendation
 ```
-Want to interact with the Dashboard? [_click here_](Documents/Finsight.pbix)
-No Power BI application? Not to worry, [_Explore here_](Documents/Finsight.pdf)
 
 ## Strategic Recommendation
 - Restructure Pricing & Procurement: Audit product-level margins and renegotiate supplier and customs clearing costs (₦0.40bn in FY2025) to restore gross margins back toward the 16.73% baseline—generating ₦100M+ in incremental gross profit at current sales volume.
@@ -120,3 +118,21 @@ No Power BI application? Not to worry, [_Explore here_](Documents/Finsight.pdf)
 - Shift Branch KPIs to Profitability: Hold branch managers in high-volume hubs (Lagos Mainland and Lagos Island) accountable for contribution margins rather than raw sales volume, and enforce strict Q4 budget freezes to prevent December spending spikes.
 
 Full Narration available [Here](Documents/narration.txt)
+
+## Tools & Skills Demonstrated
+- Power BI & Power Query: ETL data cleansing, Star Schema modeling, custom navigation, bookmarks, and interactive decomposition trees.
+- DAX (Data Analysis Expressions): Time intelligence (YoY, MoM), dynamic P&L sign logic, and variance calculations.
+- Financial & Business Analysis: P&L variance analysis, unit economics, cost-center auditing, and executive storytelling.
+
+## How to open report
+Want to interact with the Dashboard? [_click here_](Documents/Finsight.pbix)
+No Power BI application? Not to worry, [_Explore here_](Documents/Finsight.pdf)
+
+## Conclusion
+Working on this project reinforced a critical lesson in business analytics: strong top-line growth can easily hide serious operational leaks if costs aren't tracked at a granular level. By moving FinSight away from static, manual spreadsheets into an automated Star Schema model in Power BI, the data clearly showed that the company didn't have a sales problem—it had a margin and overhead control problem.
+
+This dashboard gives leadership the visibility they need to shift their focus from chasing raw revenue volume to protecting profit margins across every branch, warehouse, and department.
+
+## Let's Connect!
+
+If you have feedback on the data model, DAX measures, or dashboard layout, feel free to reach out via [Linkedin](linkedin.com/in/adelowooluwasegundavid/) or via [mail](balmcontentverse@gmail.com) or open an issue in this repository.
