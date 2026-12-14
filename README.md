@@ -1,5 +1,6 @@
 # FINSIGHT-ANALYTICS-DASHBOARD
 A Power BI financial reporting solution for a Nigerian FMCG distributor. Built as a class case study in data modelling, DAX and financial reporting. Improved version.
+
 ## OVERVIEW
 A Nigeria medium-sized fast-moving consumer goods (FMCG) company operating in 7 major cities: Lagos, Abuja, Port Harcourt, Ibadan, Kano, benin City, and Enugu with the name-FinSight Distribution & Consumer Products Ltd. Between 2024 and 2925, the company made over **52%** in revenue but gross margin kept reducing, which also caused losses before tax to get bigger. This brought up an important business question: **Why is strong revenue growth not turning into profits?**
 
