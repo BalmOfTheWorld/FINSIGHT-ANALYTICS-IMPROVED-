@@ -111,3 +111,12 @@ Narration showing problem and recommendation
 ```
 Want to interact with the Dashboard? [_click here_](Documents/Finsight.pbix)
 No Power BI application? Not to worry, [_Explore here_](Documents/Finsight.pdf)
+
+## Strategic Recommendation
+- Restructure Pricing & Procurement: Audit product-level margins and renegotiate supplier and customs clearing costs (₦0.40bn in FY2025) to restore gross margins back toward the 16.73% baseline—generating ₦100M+ in incremental gross profit at current sales volume.
+
+- Cut Diesel & Delivery Overheads: Transition high-load facilities (Central Warehouse and Lagos hubs) to hybrid solar/inverter power to curb the ₦0.50bn diesel bill, and optimize delivery routing to reduce energy and haulage costs by 20%–25% (₦150M–₦200M annual savings).
+
+- Shift Branch KPIs to Profitability: Hold branch managers in high-volume hubs (Lagos Mainland and Lagos Island) accountable for contribution margins rather than raw sales volume, and enforce strict Q4 budget freezes to prevent December spending spikes.
+
+Full Narration available [Here](Documents/narration.txt)
