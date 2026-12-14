@@ -48,4 +48,15 @@ The analysis is based on FinSight’s internal financial dataset (provided as a 
 ## Key DAX Measures & Business Logic
 I built custom DAX measures to handle financial sign logic, dynamic P&L subtotals, and time-intelligence comparisons: Revenue, cost of sales, operating expenses, total expenses, gross, operating and net profit, three margins, prior-year and YoY versions of each, and a month-on-month revenue measure. The full list with DAX is available [Here](Documents/Measures.txt)
 
+## Key Insights
+- Growth Didn't Equal Profit: Revenue jumped 52.63% from ₦1.41bn to ₦2.15bn, but total expenses grew even faster at 68.09% (₦2.10bn to ₦3.54bn), causing net losses to nearly double from -₦691.10M to -₦1.38bn.
 
+- Shrinking Product Margins: Direct cost of sales rose 61.92% (₦1.17bn to ₦1.90bn), squeezing gross margins down from 16.73% to 11.67% and leaving very little cushion to cover operating bills.
+
+- Energy & Warehouse Overheads: Operating expenses jumped 78.01% (₦888.65M to ₦1.58bn), driven heavily by Central Warehouse operations (+₦0.56bn variance) and generator/diesel fuel costs, which nearly tripled from ₦0.18bn to ₦0.50bn.
+
+- The Busiest Branches Lost the Most: The South West region generated 47.5% of total cumulative revenue (₦1.69bn of ₦3.56bn), led by Lagos Mainland (Ikeja) and Lagos Island (V.I.). However, heavy local overhead made these two branches the biggest net loss drivers in FY2025 (-₦0.51bn and -₦0.35bn).
+
+- Year-End Spending Spikes: While December brought the highest monthly sales (₦0.25bn), unchecked year-end expenses hit ₦0.40bn, resulting in a single-month loss of -₦395M.
+
+## Dashboard Visualization
