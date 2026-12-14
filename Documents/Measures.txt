@@ -1,0 +1,93 @@
+DimDate
+DimDate = 
+CALENDAR(
+    DATE(YEAR(MIN(FactFinancialTransactions[TransactionDate])), 1, 1),
+    DATE(YEAR(MAX(FactFinancialTransactions[TransactionDate])), 12, 31)
+)
+YEAR
+Year = 
+"FY" & YEAR('DimDate'[Date])
+
+Month = 
+FORMAT('DimDate'[Date], "mmm")
+
+QUARTER
+Quarter = "FY" & YEAR(DimDate[Date]) & "Q" & QUARTER(DimDate[Date])
+
+MONTH NUMBER
+Month Number = MONTH('DimDate'[Date])
+
+YEAR_MONTH
+Year-Month = FORMAT(DimDate[Date], "yyyy-mm")
+`````````````````````````````````````````````````````````````````````````````````````
+DAX FORMULAS
+........................................................................
+Time Intelligence
+......................................................................................
+Cost of Sales PY = CALCULATE([Cost of Sales], SAMEPERIODLASTYEAR('Date'[Date]))
+
+Operating expense PY = CALCULATE([Operating Expenses], SAMEPERIODLASTYEAR(DimDate[Date]))
+
+Revenue PY = CALCULATE([Revenue], SAMEPERIODLASTYEAR('Date'[Date]))
+
+Revenue YoY = DIVIDE([Revenue] - [Revenue PY], [Revenue PY])
+
+Gross profit PY = CALCULATE([Gross Profit], SAMEPERIODLASTYEAR('Date'[Date]))
+
+Total expense PY = CALCULATE([Total Expenses], SAMEPERIODLASTYEAR('Date'[Date]))
+
+Operating profit PY = CALCULATE([Operating Profit], SAMEPERIODLASTYEAR('Date'[Date]))
+
+Net Profit PY = CALCULATE([Net Profit], SAMEPERIODLASTYEAR('Date'[Date]))
+
+Net Margin PY = CALCULATE([Net Margin], SAMEPERIODLASTYEAR('Date'[Date]))
+
+Operating Margin PY = CALCULATE([Operating Margin], SAMEPERIODLASTYEAR('Date'[Date]))
+
+Gross Margin PY = CALCULATE([Gross Margin], SAMEPERIODLASTYEAR('Date'[Date]))
+
+Revenue MoM % = 
+DIVIDE([Revenue] - [Revenue Prior Month], [Revenue Prior Month])
+
+Revenue Prior Month = CALCULATE([Revenue], DATEADD('Date'[Date], -1, MONTH))
+........................................................................................................
+
+Expenditure
+.......................................................................................
+
+Cost of Sales = CALCULATE(SUM(FactFinancialTransactions[AmountNGN]), Account[AccountType] = "Cost of Sales")
+
+Operating Expenses = CALCULATE(SUM(FactFinancialTransactions[AmountNGN]), Account[AccountType] = "Operating Expense")
+
+Other Expense = CALCULATE(SUM(FactFinancialTransactions[AmountNGN]), Account[AccountType] = "Other Expense")
+
+Total Expenses = 
+[Cost of Sales] + [Operating Expenses] + [Other Expense]
+
+................................................................................................................
+Profitability
+..............................................................
+
+Revenue = CALCULATE(SUM(FactFinancialTransactions[AmountNGN]),Account[AccountType] = "Revenue")
+
+Gross Profit = [Revenue]-[Cost of Sales]
+
+Operating Profit = [Gross Profit]- [Operating Expenses] 
+
+Net Profit = [Operating Profit] + [Other Income] - [Other Expense]
+
+Other Income = CALCULATE(SUM(FactFinancialTransactions[AmountNGN]), Account[AccountType] = "Other Income")
+
+................................................................................................
+Margins
+..................................................
+Gross Margin = DIVIDE([Gross Profit], [Revenue])
+
+Operating Margin = DIVIDE([Operating Profit], [Revenue])
+
+Net Margin = DIVIDE([Net Profit], [Revenue])
+.................................................................................
+P & L
+P & L Amount = SUMX(FactFinancialTransactions, FactFinancialTransactions[AmountNGN] * RELATED(Account[NaturalSignMultiplier]))
+..............................................................................................................
+
