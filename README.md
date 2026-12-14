@@ -78,3 +78,19 @@ Standardized financial statement matrix comparing FY2024 vs. FY2025 across Sales
 Profit and loss statement with FY2024 and FY2025 comparisons.
 ```
 ### Cost
+Deep dive into expense drivers featuring total expenses and YoY variance by Cost Centre, a Top 10 Cost Increase bar chart (highlighting Finished Goods COGS, Salaries, and Diesel), and monthly expense comparisons.
+
+![Cost](Images/Cost.jpeg)
+
+```
+Expense and Cost breakdown.
+```
+### Monthly Revenue
+Six synchronized trend charts tracking monthly performance across FY2024 and FY2025 for Revenue, Gross Profit, Net Profit, Gross Margin %, Operating Margin %, and Net Margin %
+
+![Monthly Revenue](Images/MonthlyRevenue.jpeg)
+
+```
+Month-on-month revenue analysis.
+```
+
